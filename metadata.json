@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Research Tool Loop API",
+  "description": "Multi-tool gpt-5-mini research query API integrating DuckDuckGo, Wikipedia, arXiv, and PubMed with a bounded tool execution loop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
